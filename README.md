@@ -11,7 +11,7 @@
 ![Research](https://img.shields.io/badge/Research-Medical%20AI-00599C?style=for-the-badge)
 ![CPU](https://img.shields.io/badge/Training-CPU%20Only-64748B?style=for-the-badge)
 ![Version](https://img.shields.io/badge/Version-2.0.0-2563EB?style=for-the-badge)
-![Tests](https://img.shields.io/badge/Tests-461%20Recorded%20Passes-success?style=for-the-badge)
+![Testing](https://img.shields.io/badge/Testing-Pytest-success?style=for-the-badge)
 
 **A parameter-efficient convolutional research architecture
 for interaction-aware multi-branch feature fusion.**
@@ -55,7 +55,7 @@ statistical evaluation.
 | Preliminary ablation configurations | 14 |
 | Completed formal experiments | 12 |
 | Final test evaluations | 12 |
-| Recorded software test passes | 461 |
+| Software testing | Pytest test suite |
 | Computational complexity evaluations | 20 |
 | Paired statistical tests | 44 |
 | Bootstrap resamples per test split | 10,000 |
@@ -625,3 +625,79 @@ Developed for the investigation of adaptive contextual
 feature fusion in medical image classification.
 
 </div>
+
+---
+
+## Research Results and Publication Figures
+
+The following figures present the recorded experimental
+results and exploratory statistical analyses.
+
+### ROC Curve
+
+![ROC Curve](research/figures/01_roc.png)
+
+### Precision-Recall Curve
+
+![Precision Recall](research/figures/02_precision_recall.png)
+
+### Computational Efficiency
+
+![Parameter Accuracy Tradeoff](research/figures/06_parameter_accuracy_tradeoff.png)
+
+### Statistical Confidence Intervals
+
+![AUC Confidence Intervals](research/figures/04_auc_confidence_intervals.png)
+
+### Paired Statistical Comparisons
+
+![Paired Comparisons](research/figures/05_paired_auc_differences.png)
+
+### Calibration Analysis
+
+![Calibration](research/figures/03_calibration.png)
+
+### Generalization Analysis
+
+![Validation Test Gap](research/figures/07_validation_test_gap.png)
+
+### Adaptive Fusion Behavior - Pilot Study
+
+![Fusion Weights](research/figures/08_pilot_fusion_weights.png)
+
+### Confusion Matrix
+
+![Confusion Matrix](research/figures/09_confusion_matrix.png)
+
+---
+
+## Research Documentation
+
+| Resource | Link |
+|---|---|
+| Statistical Report | [View Report](research/REPORT.md) |
+| Research Directory | [View Documentation](research/README.md) |
+| Formal Test Results | [CSV](research/tables/formal_test_results.csv) |
+| Formal Validation Results | [CSV](research/tables/formal_validation_results.csv) |
+| Architecture Complexity | [CSV](research/tables/architecture_complexity.csv) |
+| Confidence Intervals | [CSV](research/tables/confidence_intervals.csv) |
+| Paired Statistical Tests | [CSV](research/tables/paired_tests.csv) |
+| Calibration Metrics | [CSV](research/tables/calibration_metrics.csv) |
+| Research Scope | [JSON](research/study_scope.json) |
+
+The formal experimental scope was reduced after validation
+results became available due to computational constraints.
+The statistical analyses are exploratory and image-level.
+
+Raw medical images, individual predictions and model
+checkpoints are not distributed.
+
+---
+
+## License
+
+This repository is distributed under the
+[MIT License](LICENSE).
+
+This license does not override third-party dataset,
+software or publication rights.
