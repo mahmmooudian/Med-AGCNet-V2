@@ -1,0 +1,4 @@
+first_split,second_split,total_pairs,hash_candidates_excluding_exact,near_duplicate_candidates
+train,val,2466992,33591,0
+train,test,2937792,47973,0
+val,test,326976,5905,0

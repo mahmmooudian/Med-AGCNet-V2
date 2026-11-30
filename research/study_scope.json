@@ -1,0 +1,14 @@
+{
+    "original_planned_experiments": 100,
+    "completed_experiments": 12,
+    "interrupted_experiments": 1,
+    "unexecuted_experiments": 87,
+    "completed_seeds": [42],
+    "interrupted_model": "ablation_a11",
+    "termination_reason": "Hardware and computational resource constraints",
+    "training_closed": true,
+    "additional_training_planned": false,
+    "test_evaluated": false,
+    "multi_seed_analysis_available": false,
+    "scope_changed_after_validation_results": true
+}
